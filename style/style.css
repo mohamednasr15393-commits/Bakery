@@ -1,0 +1,331 @@
+.clear-fix {
+  clear: both;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Alegreya", serif;
+  color: rgb(71, 70, 70);
+}
+#header {
+  width: 100%;
+  height: 110vh; /*"viewport height," 'vh' 
+    allows you to size elements relative to the height of the browser
+     window */
+  background-image: url(./../images/drew-coffman-1872.jpg);
+  background-size: cover;
+  background-position: center;
+}
+#header h1 {
+  font-size: 70px;
+  margin: 30px 0;
+  font-weight: 700;
+  color: white;
+}
+#header h3 {
+  color: white;
+}
+
+#header .home-content {
+  text-align: center;
+  color: white;
+  padding-top: 200px;
+}
+
+#header button {
+  padding: 20px 30px;
+  color: white;
+  border-radius: 10%;
+  margin-top: 20px;
+}
+
+#header .btn-1 {
+  background-color: #8e7854;
+  border: solid 2px #8e7854;
+}
+#header .btn-1:hover {
+  background-color: whitesmoke;
+  color: black;
+}
+#header .btn-2 {
+  background-color: transparent;
+  border: solid 2px white;
+}
+#header .btn-2:hover {
+  background-color: #8e7854;
+}
+#header .home-content p {
+  width: 450px;
+  margin: auto;
+}
+
+/* NavBar Stylig */
+nav {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+nav img {
+  width: 180px;
+}
+nav ul {
+  float: right;
+  color: white;
+  vertical-align: bottom;
+}
+nav ul li {
+  display: inline-block;
+}
+
+#logo {
+  float: left;
+}
+#Links a {
+  color: white;
+  text-decoration: none;
+  margin-right: 25px;
+  font-size: larger;
+}
+.layer {
+  background-color: rgba(000, 000, 000, 0.2);
+  height: 110vh;
+  width: 100%;
+}
+
+/* About Style */
+.about {
+  width: 85%;
+  margin: 80px auto;
+  color: #686868;
+}
+.about-img {
+  float: left;
+  width: 50%;
+}
+.about-img img {
+  width: 100%;
+}
+.about-caption {
+  width: 45%;
+  float: right;
+  margin-right: 5px;
+  margin-top: 50px;
+}
+.about-caption h2 {
+  font-size: xx-large;
+  text-align: center;
+}
+.about-caption p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  text-align: center;
+  line-height: 1.5;
+}
+.icon {
+  margin: 20px 0;
+}
+.icon img {
+  vertical-align: middle;
+  width: 40px;
+}
+.about-info .icon span {
+  font-size: large;
+}
+/* <!-- </About --> */
+
+/* Our Offrer */
+.offer {
+  background-color: rgba(222, 219, 219, 0.2);
+}
+.offer-container {
+  width: 85%;
+  margin: auto;
+  padding: 50px;
+}
+.offer .offer-caption {
+  width: 45%;
+  float: left;
+  text-align: center;
+  margin: 60px 30px;
+  color: #686868;
+  line-height: 1.5;
+}
+.offer .offer-caption h2 {
+  font-size: 35px;
+  font-family: "Alegreya", serif;
+  font-weight: 600;
+}
+.offer .offer-image {
+  width: 50%;
+  float: right;
+}
+.offer .offer-image img {
+  width: 90%;
+  margin: 30px 0 30px 30px;
+}
+.offer-caption .parg {
+  margin: 40px 0px 30px;
+}
+.offer-caption p {
+  font-family: "Alegreya", serif;
+  font-size: large;
+}
+/* </Our Offer */
+
+/* Gallery */
+.gallery {
+  text-align: center;
+  margin: 60px 0px;
+}
+.gallery .meals {
+  width: 88%;
+  margin: auto;
+}
+.gallery .gallery-caption {
+  padding: 30px 0px 20px;
+}
+.gallery .gallery-caption h3 {
+  font-size: x-large;
+}
+.gallery .gallery-caption p {
+  font-size: 15px;
+}
+
+.gallery .meal {
+  width: 33.333%;
+  float: left;
+  padding: 20px;
+}
+.gallery .meal img {
+  width: 100%;
+  border-radius: 5px;
+}
+.gallery .meal p {
+  line-height: 2;
+  color: #686868;
+}
+.gallery .meal h4 {
+  font-size: x-large;
+}
+/* </Gallery */
+
+/* Blog */
+.blog {
+  background-color: rgba(222, 219, 219, 0.2);
+  margin-bottom: 60px;
+}
+.blog .blog-caption {
+  width: 85%;
+  margin: auto;
+}
+.blog .blog-contact {
+  width: 45%;
+  float: left;
+  margin-block: 50px;
+}
+.blog .blog-map {
+  width: 45%;
+  float: right;
+  margin-block: 50px;
+}
+/* </Blog */
+
+/* Footer */
+#footer {
+  background-color: #403d38;
+  color: rgba(236, 236, 236, 0.54);
+}
+#footer .contaoner {
+  width: 85%;
+  margin: auto;
+}
+#footer .contaoner p {
+  display: inline-block;
+}
+#footer h5 {
+  color: white;
+  font-size: large;
+}
+#footer .line hr {
+  font-size: x-large;
+}
+#footer .contact-details img {
+  vertical-align: middle;
+}
+
+#footer .about-us {
+  width: 24%;
+  float: left;
+  margin-block: 60px;
+  padding-inline: 1.875rem;
+}
+
+#footer .special {
+  width: 24%;
+
+  margin-block: 60px;
+
+  padding-inline: 1.875rem;
+  float: left;
+}
+
+#footer .op-hours {
+  width: 24%;
+  float: left;
+  margin-block: 60px;
+
+  padding-inline: 1.875rem;
+}
+
+#footer .contact-details {
+  width: 24%;
+  float: left;
+  margin-block: 60px;
+  padding-inline: 1.875rem;
+  background-image: url(./../images/edit-contact-details-map-.png);
+  background-position: 90% 70%;
+  background-repeat: no-repeat;
+}
+/* </Footer  */
+
+/* End-Footer */
+.footer-bottom {
+  background-color: #353330;
+}
+.foot-container {
+  margin: auto;
+  width: 50%;
+  text-align: center;
+}
+.foot-container .foot-logo img {
+  margin-top: 70px;
+}
+
+.foot-container p {
+  color: #686868;
+  margin-block: 20px;
+}
+.foot-container .social {
+  margin-left: 10px;
+}
+.foot-container .social img {
+  width: 40px;
+  height: 40px;
+  background-color: #403d38;
+  margin-inline: 0.3125rem;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  margin-bottom: 50px;
+}
+/* </End-Footer */
